@@ -1,3 +1,16 @@
-An experimental online platform to test various formats of electronic publishing. E-books focus on Informatics, Information Theory, Quantum Computing, Cybernetics, Natural Science, and Popular Science.
+# Books in the project:
+
+## Data Science and Informatics
+Informatics, Information Theory, Cryptography
+## Quantum Computing
+Quantum Computing Primer
+## Philosophy of Science
+Scientific Method, Cybernetics, Natural Science, Popular Science
+## Social Effects of Scientific Research
+Data Free Science, Media Governance
+## Data Science
+R Primer, Open Sounce in Data Science
+## Popular Science
+Digital Data Dystopia
 
 The project aims to test an optimal size of e-book format for reading in a web browser, on desktop and mobile devices.
