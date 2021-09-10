@@ -11,6 +11,6 @@ Data Free Science, Media Governance
 ## Data Science
 R Primer, Open Sounce in Data Science
 ## Popular Science
-Digital Data Dystopia
+Digital Data Dystopia, Inner Vision, Station Earth
 
 The project aims to test an optimal size of e-book format for reading in a web browser, on desktop and mobile devices.
